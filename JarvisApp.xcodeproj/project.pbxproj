@@ -1,0 +1,311 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5921E177F843DDBFD3E4FAE6 /* JarvisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8D96D70D37BF3F94CFB6311 /* JarvisApp.swift */; };
+		864332BCAE7845DB4406D527 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB15FAB92E83D6941A2313C5 /* ContentView.swift */; };
+		009B9861FCDE81DE3F05BEEC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F45E8B8E36A1AF3281ADE3F /* HomeView.swift */; };
+		3EFC4CBB589705D4AA57AA5B /* VoiceCommandPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6930236FA1B662FC917A33D2 /* VoiceCommandPanel.swift */; };
+		A845D7C7942EF9896ED34CEE /* LedgerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADF1C153DB30AF413B4B3A23 /* LedgerView.swift */; };
+		3E1C80BE391D0BD30AD348D9 /* NewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7456BCB967B63FDF8C6123F /* NewsView.swift */; };
+		F61A720C76F5D7FB47490D9E /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5A333F1B03842CAD3EB352 /* WeatherView.swift */; };
+		3ED5C28C0C4363976C6591C5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA9D04D0EC30A4864F72399E /* Theme.swift */; };
+		2086F42EEE1ACF8DF5677743 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B71779069404E9AF557F3CEA /* Models.swift */; };
+		B10D44EC454C91E271E84372 /* TransactionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C02C3FAE211AD87C3DD52A5 /* TransactionStore.swift */; };
+		AA1F19940541FBAF7F60453E /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACCBB224F2C7961F22ECC38B /* WeatherService.swift */; };
+		C9346354E2CAFC3989EDEFAB /* NewsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DA0061EA05007894CFCA77 /* NewsService.swift */; };
+		AB4550A0E98723E907838C98 /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953027004E1A98551976C152 /* SpeechManager.swift */; };
+		08AC5FA5D519B88E74339F86 /* CommandProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0AD31B399ED75174EE9E1E1 /* CommandProcessor.swift */; };
+		028D41317503A8B857FAB707 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 35DFB9D4EC0A1725CBB9E22A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AF377D25A2AB59C1B84B8A01 /* JarvisApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JarvisApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8D96D70D37BF3F94CFB6311 /* JarvisApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarvisApp.swift; sourceTree = "<group>"; };
+		AB15FAB92E83D6941A2313C5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3F45E8B8E36A1AF3281ADE3F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		6930236FA1B662FC917A33D2 /* VoiceCommandPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCommandPanel.swift; sourceTree = "<group>"; };
+		ADF1C153DB30AF413B4B3A23 /* LedgerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerView.swift; sourceTree = "<group>"; };
+		C7456BCB967B63FDF8C6123F /* NewsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsView.swift; sourceTree = "<group>"; };
+		8E5A333F1B03842CAD3EB352 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		DA9D04D0EC30A4864F72399E /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B71779069404E9AF557F3CEA /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		9C02C3FAE211AD87C3DD52A5 /* TransactionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionStore.swift; sourceTree = "<group>"; };
+		ACCBB224F2C7961F22ECC38B /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		D5DA0061EA05007894CFCA77 /* NewsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsService.swift; sourceTree = "<group>"; };
+		953027004E1A98551976C152 /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechManager.swift; sourceTree = "<group>"; };
+		C0AD31B399ED75174EE9E1E1 /* CommandProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandProcessor.swift; sourceTree = "<group>"; };
+		35DFB9D4EC0A1725CBB9E22A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B7D96E024596D9751E99AA6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A0E287C9B39920FADA434C1F = {
+			isa = PBXGroup;
+			children = (
+				A6AA7CCB64010AA72D59C346 /* JarvisApp */,
+				39CADAA47EBB3847F118D617 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A6AA7CCB64010AA72D59C346 /* JarvisApp */ = {
+			isa = PBXGroup;
+			children = (
+				C8D96D70D37BF3F94CFB6311 /* JarvisApp.swift */,
+				AB15FAB92E83D6941A2313C5 /* ContentView.swift */,
+				3F45E8B8E36A1AF3281ADE3F /* HomeView.swift */,
+				6930236FA1B662FC917A33D2 /* VoiceCommandPanel.swift */,
+				ADF1C153DB30AF413B4B3A23 /* LedgerView.swift */,
+				C7456BCB967B63FDF8C6123F /* NewsView.swift */,
+				8E5A333F1B03842CAD3EB352 /* WeatherView.swift */,
+				DA9D04D0EC30A4864F72399E /* Theme.swift */,
+				B71779069404E9AF557F3CEA /* Models.swift */,
+				9C02C3FAE211AD87C3DD52A5 /* TransactionStore.swift */,
+				ACCBB224F2C7961F22ECC38B /* WeatherService.swift */,
+				D5DA0061EA05007894CFCA77 /* NewsService.swift */,
+				953027004E1A98551976C152 /* SpeechManager.swift */,
+				C0AD31B399ED75174EE9E1E1 /* CommandProcessor.swift */,
+				35DFB9D4EC0A1725CBB9E22A /* Assets.xcassets */,
+			);
+			path = JarvisApp;
+			sourceTree = "<group>";
+		};
+		39CADAA47EBB3847F118D617 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF377D25A2AB59C1B84B8A01 /* JarvisApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C34381A9102D29E6D4B9755 /* JarvisApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B98AA760508C81CFCC487419 /* Build configuration list for PBXNativeTarget "JarvisApp" */;
+			buildPhases = (
+				149926A54FDA2D76261CC0EB /* Sources */,
+				B7D96E024596D9751E99AA6B /* Frameworks */,
+				0B4A27028F00D7CA8318FEDF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JarvisApp;
+			productName = JarvisApp;
+			productReference = AF377D25A2AB59C1B84B8A01 /* JarvisApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE19EBACB81E46B9FD473D8F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					0C34381A9102D29E6D4B9755 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A957D1F43CBDA59CC5F76F41 /* Build configuration list for PBXProject "JarvisApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ja,
+				Base,
+			);
+			mainGroup = A0E287C9B39920FADA434C1F;
+			productRefGroup = 39CADAA47EBB3847F118D617 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0C34381A9102D29E6D4B9755 /* JarvisApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0B4A27028F00D7CA8318FEDF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				028D41317503A8B857FAB707 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		149926A54FDA2D76261CC0EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5921E177F843DDBFD3E4FAE6 /* JarvisApp.swift in Sources */,
+				864332BCAE7845DB4406D527 /* ContentView.swift in Sources */,
+				009B9861FCDE81DE3F05BEEC /* HomeView.swift in Sources */,
+				3EFC4CBB589705D4AA57AA5B /* VoiceCommandPanel.swift in Sources */,
+				A845D7C7942EF9896ED34CEE /* LedgerView.swift in Sources */,
+				3E1C80BE391D0BD30AD348D9 /* NewsView.swift in Sources */,
+				F61A720C76F5D7FB47490D9E /* WeatherView.swift in Sources */,
+				3ED5C28C0C4363976C6591C5 /* Theme.swift in Sources */,
+				2086F42EEE1ACF8DF5677743 /* Models.swift in Sources */,
+				B10D44EC454C91E271E84372 /* TransactionStore.swift in Sources */,
+				AA1F19940541FBAF7F60453E /* WeatherService.swift in Sources */,
+				C9346354E2CAFC3989EDEFAB /* NewsService.swift in Sources */,
+				AB4550A0E98723E907838C98 /* SpeechManager.swift in Sources */,
+				08AC5FA5D519B88E74339F86 /* CommandProcessor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C2288A43E0BF1A66A79B8C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BD10AF701F62536BF8B16377 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		13CB2D1EF92A8A7069350E05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ジャービス";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "現在地の天気を表示するために位置情報を使います。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "音声で指示するためにマイクを使います。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "話した指示を文字に変換するために音声認識を使います。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.jarvisapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7F6565376FAF9DDA85819C60 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ジャービス";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "現在地の天気を表示するために位置情報を使います。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "音声で指示するためにマイクを使います。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "話した指示を文字に変換するために音声認識を使います。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.jarvisapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A957D1F43CBDA59CC5F76F41 /* Build configuration list for PBXProject "JarvisApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C2288A43E0BF1A66A79B8C6 /* Debug */,
+				BD10AF701F62536BF8B16377 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B98AA760508C81CFCC487419 /* Build configuration list for PBXNativeTarget "JarvisApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13CB2D1EF92A8A7069350E05 /* Debug */,
+				7F6565376FAF9DDA85819C60 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE19EBACB81E46B9FD473D8F /* Project object */;
+}
