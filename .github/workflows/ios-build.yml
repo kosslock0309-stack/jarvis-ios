@@ -1,0 +1,57 @@
+name: iOS Build (unsigned)
+
+# 署名なしビルド確認用ワークフロー。
+# Macを持っていなくても、GitHubのmacOSランナー上で
+# 「コンパイルが通るか」を確認できます。
+# 生成される未署名IPAは AltStore / SideStore 等で
+# 自分のApple IDで再署名して入れる用途にも使えます
+# （そのままではiPhoneにインストールできません）。
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore app icon
+        run: |
+          base64 --decode \
+            JarvisApp/Assets.xcassets/AppIcon.appiconset/icon-1024.png.b64 \
+            > JarvisApp/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build (no code signing)
+        run: |
+          xcodebuild \
+            -project JarvisApp.xcodeproj \
+            -scheme JarvisApp \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/JarvisApp.app"
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          cd build
+          zip -r JarvisApp-unsigned.ipa Payload
+          ls -lh JarvisApp-unsigned.ipa
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: JarvisApp-unsigned-ipa
+          path: build/JarvisApp-unsigned.ipa
+          if-no-files-found: error
