@@ -214,3 +214,4 @@ App Groupで家計簿データ（transactions.json）を本体と共有する形
   認識精度や利用可否は端末・通信環境・Apple側の提供状況に依存します
 
 <!-- build retry: 2026-12-15 -->
+<!-- build retry 2: 2026-12-15 -->
